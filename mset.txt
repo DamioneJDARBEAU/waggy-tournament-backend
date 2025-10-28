@@ -1,0 +1,5 @@
+dickdazz_db_user
+PXjfgZ5Ekun31add
+
+mongodb+srv://dickdazz_db_user:PXjfgZ5Ekun31add@damionecluster0.19gafv6.mongodb.net/?appName=DamioneCluster0
+mongodb+srv://dickdazz_db_user:PXjfgZ5Ekun31add@damionecluster0.19gafv6.mongodb.net/
